@@ -1,7 +1,9 @@
 import hasanRaheemBlog from './hasanRaheemBlog';
 import artDhakaBlog from './artDhakaBlog';
+import brandActivationBangladeshBlog from './brandActivationBangladeshBlog';
 
 export const blogs = [
+  brandActivationBangladeshBlog,
   hasanRaheemBlog,
   artDhakaBlog,
   {
