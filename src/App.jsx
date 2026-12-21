@@ -6,7 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Header from './components/Header';
 import SlideOutMenu from './components/SlideOutMenu';
 import Footer from './components/Footer';
-import OceanSound from './components/OceanSound';
+import ChristmasSound from './components/ChristmasSound';
 import HolidayEffects from './components/HolidayEffects';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -116,7 +116,7 @@ export default function App() {
         </Suspense>
         <Footer />
       </div>
-      <OceanSound />
+      <ChristmasSound />
     </>
   );
 }
