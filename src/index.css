@@ -268,6 +268,184 @@
   .visual-frame img { animation: none; transform: none; }
 }
 
+.christmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.christmas-snowflake {
+  position: absolute;
+  top: -1.5rem;
+  left: var(--snow-left);
+  color: var(--snow-color);
+  font-size: var(--snow-size);
+  line-height: 1;
+  opacity: 0.92;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.62), 0 0 9px rgba(255, 255, 255, 0.55);
+  animation: christmas-fall var(--snow-duration) var(--snow-delay) linear infinite;
+}
+
+.christmas-snow--paused .christmas-snowflake {
+  animation-play-state: paused;
+}
+
+@keyframes christmas-fall {
+  from { transform: translate3d(0, -2rem, 0) rotate(0deg); }
+  to { transform: translate3d(2.5rem, calc(100vh + 3rem), 0) rotate(360deg); }
+}
+
+.santa-sleigh-flight {
+  position: fixed;
+  top: var(--flight-top);
+  left: 0;
+  z-index: 55;
+  width: clamp(210px, 25vw, 320px);
+  pointer-events: none;
+  animation: santa-sleigh-across 8s cubic-bezier(0.35, 0.05, 0.65, 0.95) both;
+}
+
+.santa-sleigh-flight--ltr {
+  --flight-start-x: -110%;
+  --flight-20-x: 12vw;
+  --flight-42-x: 38vw;
+  --flight-64-x: 64vw;
+  --flight-82-x: 84vw;
+  --flight-end-x: 110vw;
+}
+
+.santa-sleigh-flight--rtl {
+  --flight-start-x: 110vw;
+  --flight-20-x: 84vw;
+  --flight-42-x: 64vw;
+  --flight-64-x: 38vw;
+  --flight-82-x: 12vw;
+  --flight-end-x: -110%;
+}
+
+.santa-sleigh-flight img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.2));
+}
+
+.santa-sleigh-flight--rtl img {
+  transform: scaleX(-1);
+}
+
+.sleigh-gift-drop {
+  position: fixed;
+  z-index: 54;
+  width: clamp(28px, 2.6vw, 40px);
+  aspect-ratio: 28 / 30;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.28));
+  animation: sleigh-gift-drop 2.2s cubic-bezier(0.18, 0.61, 0.35, 1) forwards;
+}
+
+.sleigh-gift-drop svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes sleigh-gift-drop {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(0.9); opacity: 0.95; }
+  18% { opacity: 1; }
+  100% { transform: translate3d(var(--gift-drift-x), 82px, 0) rotate(var(--gift-rotation)) scale(0.78); opacity: 0; }
+}
+
+@keyframes santa-sleigh-across {
+  0% { transform: translate3d(var(--flight-start-x), 0, 0) rotate(-3deg) scale(0.96); }
+  20% { transform: translate3d(var(--flight-20-x), -2.2vh, 0) rotate(2deg) scale(1); }
+  42% { transform: translate3d(var(--flight-42-x), 1.4vh, 0) rotate(-1.5deg) scale(1.01); }
+  64% { transform: translate3d(var(--flight-64-x), -1.8vh, 0) rotate(1.8deg) scale(1); }
+  82% { transform: translate3d(var(--flight-82-x), 0.8vh, 0) rotate(-1deg) scale(0.99); }
+  100% { transform: translate3d(var(--flight-end-x), 0, 0) rotate(-2deg) scale(0.96); }
+}
+
+.menu-santa-hat {
+  position: absolute;
+  top: -0.6rem;
+  right: -0.25rem;
+  z-index: 1;
+  width: 3rem;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.28));
+}
+
+.menu-santa-hat--compact {
+  top: -0.85rem;
+  right: -0.025rem;
+  width: 2.8rem;
+}
+
+.holiday-controls {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 3.75rem);
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.holiday-control {
+  display: grid;
+  width: 2.65rem;
+  height: 2.65rem;
+  place-items: center;
+  border: 1px solid rgba(232, 200, 121, 0.4);
+  border-radius: 9999px;
+  background: rgba(10, 10, 10, 0.88);
+  color: #f1d8a6;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.holiday-control:hover {
+  transform: translateY(-2px);
+  background: #f1d8a6;
+  color: #0a0a0a;
+}
+
+.holiday-control:focus-visible {
+  outline: 2px solid #f1d8a6;
+  outline-offset: 3px;
+}
+
+.holiday-control svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.holiday-control--pause svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.holiday-control--pause svg path:last-child {
+  fill: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-snow { display: none; }
+  .santa-sleigh-flight { display: none; }
+  .holiday-controls { display: none; }
+  .holiday-control { transition: none; }
+}
 
 @layer utilities {
   .menu-scroll {

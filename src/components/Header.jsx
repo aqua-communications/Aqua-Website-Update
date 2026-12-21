@@ -11,6 +11,18 @@ const navLinks = [
   ['Contact', '/contact'],
 ];
 
+function SantaHat({ compact = false }) {
+  return (
+    <img
+      className={`menu-santa-hat${compact ? ' menu-santa-hat--compact' : ''}`}
+      src="/images/santa-hat.png"
+      alt=""
+      aria-hidden="true"
+      draggable="false"
+    />
+  );
+}
+
 export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
   const location = useLocation();
   const isHome = location.pathname === '/';
@@ -77,12 +89,13 @@ export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
           aria-label="Open navigation"
           aria-expanded={menuOpen}
           aria-controls="site-navigation"
-          className="group pointer-events-auto flex h-14 w-16 items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#85ffff]"
+          className="group pointer-events-auto relative flex h-14 w-16 items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#85ffff]"
         >
           <span className="flex w-10 flex-col gap-[8px]" aria-hidden="true">
             <span className="block h-[2.5px] w-full origin-right bg-black transition-transform duration-300 ease-out group-hover:scale-x-[0.82]" />
             <span className="block h-[2.5px] w-full origin-right bg-black transition-transform duration-300 ease-out group-hover:scale-x-[1.08]" />
           </span>
+          <SantaHat />
         </button>
       </div>
 
@@ -130,12 +143,13 @@ export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
             aria-label="Open full navigation"
             aria-expanded={menuOpen}
             aria-controls="site-navigation"
-            className="group flex h-10 w-11 shrink-0 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#85ffff]"
+            className="group relative flex h-10 w-11 shrink-0 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#85ffff]"
           >
             <span className="flex w-6 flex-col gap-[5px]" aria-hidden="true">
               <span className="block h-[2px] w-full origin-right bg-white transition-transform duration-300 group-hover:scale-x-[0.76]" />
               <span className="block h-[2px] w-full origin-right bg-white transition-transform duration-300 group-hover:scale-x-[1.08]" />
             </span>
+            <SantaHat compact />
           </button>
         </div>
       </div>

@@ -7,6 +7,7 @@ import Header from './components/Header';
 import SlideOutMenu from './components/SlideOutMenu';
 import Footer from './components/Footer';
 import OceanSound from './components/OceanSound';
+import HolidayEffects from './components/HolidayEffects';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -86,6 +87,7 @@ export default function App() {
 
   return (
     <>
+      <HolidayEffects />
       <SlideOutMenu isOpen={menuOpen} onClose={() => setMenuOpen(false)} />
       <Header
         onMenuOpen={handleMenuOpen}
