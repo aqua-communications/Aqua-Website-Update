@@ -347,7 +347,7 @@
   left: 50%;
   width: clamp(5rem, 7.5vw, 8.5rem);
   height: auto;
-  transform: translateX(-50%) rotate(10deg);
+  transform: translateX(-50%) rotate(-8deg);
   transform-origin: 50% 85%;
   pointer-events: none;
 }
