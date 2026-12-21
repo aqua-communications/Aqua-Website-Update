@@ -343,11 +343,11 @@
 
 .architect-final-t img {
   position: absolute;
-  top: -0.18em;
-  right: -0.06em;
-  width: clamp(3rem, 5vw, 5.75rem);
+  top: -0.22em;
+  left: 50%;
+  width: clamp(5rem, 7.5vw, 8.5rem);
   height: auto;
-  transform: rotate(-30deg);
+  transform: translateX(-50%) rotate(10deg);
   transform-origin: 50% 85%;
   pointer-events: none;
 }
