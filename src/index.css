@@ -344,10 +344,10 @@
 .architect-final-t img {
   position: absolute;
   top: -0.22em;
-  left: calc(50% + 15px);
+  left: calc(50% + 18px);
   width: clamp(8.05rem, 12.075vw, 13.685rem);
   height: auto;
-  transform: translateX(-50%) rotate(-8deg) scale(2);
+  transform: translateX(-50%) rotate(-8deg) scale(1.275);
   transform-origin: 50% 85%;
   pointer-events: none;
 }
