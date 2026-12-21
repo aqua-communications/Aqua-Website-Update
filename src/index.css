@@ -344,7 +344,7 @@
 .architect-final-t img {
   position: absolute;
   top: -0.22em;
-  left: 50%;
+  left: calc(50% + 15px);
   width: clamp(5rem, 7.5vw, 8.5rem);
   height: auto;
   transform: translateX(-50%) rotate(-8deg);
