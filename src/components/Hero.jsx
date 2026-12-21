@@ -212,8 +212,10 @@ export default function Hero() {
           </div>
 
           <h1 className="uppercase font-black tracking-[-0.072em] leading-[0.82] text-[clamp(2.6rem,10.9vw,11rem)]">
-            <span className="block overflow-hidden">
-              <span className="hero-line block">We Architect</span>
+            <span className="block overflow-visible">
+              <span className="hero-line block">
+                We Architec<span className="architect-final-t">T<img src="/images/santa-hat.png" alt="" aria-hidden="true" draggable="false" /></span>
+              </span>
             </span>
             <span className="block overflow-hidden">
               <span className="hero-line block">Experiences</span>

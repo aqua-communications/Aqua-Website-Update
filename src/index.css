@@ -336,6 +336,22 @@
   transform: scaleX(-1);
 }
 
+.architect-final-t {
+  position: relative;
+  display: inline-block;
+}
+
+.architect-final-t img {
+  position: absolute;
+  top: -0.18em;
+  right: -0.06em;
+  width: clamp(2.4rem, 4vw, 4.75rem);
+  height: auto;
+  transform: rotate(12deg);
+  transform-origin: 50% 85%;
+  pointer-events: none;
+}
+
 .sleigh-gift-drop {
   position: fixed;
   z-index: 54;
@@ -377,6 +393,10 @@
   object-fit: contain;
   pointer-events: none;
   filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.28));
+}
+
+.home-header-logo {
+  filter: brightness(0) invert(1);
 }
 
 .menu-santa-hat--compact {

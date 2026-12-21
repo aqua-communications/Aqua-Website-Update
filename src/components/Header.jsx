@@ -72,7 +72,7 @@ export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
             src="/images/aqua-logo-black.png"
             alt=""
             aria-hidden="true"
-            className="h-10 w-auto object-contain transition-transform duration-300 ease-out group-hover:scale-105 sm:h-11"
+            className="home-header-logo h-10 w-auto object-contain transition-transform duration-300 ease-out group-hover:scale-105 sm:h-11"
             draggable="false"
           />
         </Link>
@@ -92,8 +92,8 @@ export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
           className="group pointer-events-auto relative flex h-14 w-16 items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#85ffff]"
         >
           <span className="flex w-10 flex-col gap-[8px]" aria-hidden="true">
-            <span className="block h-[2.5px] w-full origin-right bg-black transition-transform duration-300 ease-out group-hover:scale-x-[0.82]" />
-            <span className="block h-[2.5px] w-full origin-right bg-black transition-transform duration-300 ease-out group-hover:scale-x-[1.08]" />
+            <span className="block h-[2.5px] w-full origin-right bg-white transition-transform duration-300 ease-out group-hover:scale-x-[0.82]" />
+            <span className="block h-[2.5px] w-full origin-right bg-white transition-transform duration-300 ease-out group-hover:scale-x-[1.08]" />
           </span>
           <SantaHat />
         </button>
