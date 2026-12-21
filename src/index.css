@@ -345,9 +345,9 @@
   position: absolute;
   top: -0.18em;
   right: -0.06em;
-  width: clamp(2.4rem, 4vw, 4.75rem);
+  width: clamp(3rem, 5vw, 5.75rem);
   height: auto;
-  transform: rotate(12deg);
+  transform: rotate(-30deg);
   transform-origin: 50% 85%;
   pointer-events: none;
 }
