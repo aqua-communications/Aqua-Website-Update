@@ -345,7 +345,7 @@
   position: absolute;
   top: -0.22em;
   left: calc(50% + 15px);
-  width: clamp(5.75rem, 8.625vw, 9.775rem);
+  width: clamp(8.05rem, 12.075vw, 13.685rem);
   height: auto;
   transform: translateX(-50%) rotate(-8deg);
   transform-origin: 50% 85%;
