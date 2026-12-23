@@ -17,7 +17,7 @@ export default function BlogCard({ blog, index }) {
         </div>
         {blog.imageAvailable && blog.image ? (
           <div className="relative mt-6 overflow-hidden border border-black/10 bg-black/5">
-            <img src={blog.image} alt={blog.imageAlt || blog.title} className="h-56 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] md:h-64" />
+            <img src={blog.image} alt={blog.imageAlt || blog.title} title={blog.imageTitle} className="h-56 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] md:h-64" />
             <span className="absolute bottom-3 right-3 rounded-full bg-black/70 px-3 py-1.5 backdrop-blur-sm">
               <img src="/images/aqua-logo.png" alt="" aria-hidden="true" className="h-5 w-auto object-contain" />
             </span>

@@ -1,8 +1,12 @@
 import hasanRaheemBlog from './hasanRaheemBlog';
 import artDhakaBlog from './artDhakaBlog';
 import brandActivationBangladeshBlog from './brandActivationBangladeshBlog';
+import christmasBrandActivationBlog from './christmasBrandActivationBlog';
+import newYearCorporateEventBlog from './newYearCorporateEventBlog';
 
 export const blogs = [
+  newYearCorporateEventBlog,
+  christmasBrandActivationBlog,
   brandActivationBangladeshBlog,
   hasanRaheemBlog,
   artDhakaBlog,

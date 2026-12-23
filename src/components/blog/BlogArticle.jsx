@@ -38,7 +38,8 @@ export default function BlogArticle({ blog }) {
 
       {blog.imageAvailable && blog.image ? (
         <figure className="relative mt-10 overflow-hidden border border-black/10 bg-[#e9f5f6]" aria-label={blog.imageAlt}>
-          <img src={blog.image} alt={blog.imageAlt || blog.title} className="block h-auto w-full" />
+          <img src={blog.image} alt={blog.imageAlt || blog.title} title={blog.imageTitle} className="block h-auto w-full" />
+          {blog.imageCaption ? <figcaption className="px-4 py-3 text-sm text-black/55 md:px-6">{blog.imageCaption}</figcaption> : null}
           <span className="absolute bottom-4 right-4 rounded-full bg-black/70 px-4 py-2 backdrop-blur-sm md:bottom-6 md:right-6">
             <img src="/images/aqua-logo.png" alt="" aria-hidden="true" className="h-6 w-auto object-contain md:h-8" />
           </span>

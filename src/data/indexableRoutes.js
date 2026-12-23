@@ -19,6 +19,8 @@ export const indexableRoutes = [
   '/team',
   '/testimonials',
   '/blog',
+  '/blog/new-year-corporate-event-bangladesh',
+  '/blog/christmas-brand-activation-ideas-bangladesh',
   '/blog/what-is-brand-activation-bangladesh',
   '/blog/hasan-raheem-dil-kay-parday-tour-dhaka-2026',
   '/blog/art-dhaka-2026-aloki-art-architecture-brand-experience',
