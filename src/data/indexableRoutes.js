@@ -19,6 +19,7 @@ export const indexableRoutes = [
   '/team',
   '/testimonials',
   '/blog',
+  '/blog/popeyes-homecoming-2026-dhaka-event-details',
   '/blog/new-year-corporate-event-bangladesh',
   '/blog/christmas-brand-activation-ideas-bangladesh',
   '/blog/what-is-brand-activation-bangladesh',

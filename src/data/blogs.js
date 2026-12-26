@@ -3,8 +3,10 @@ import artDhakaBlog from './artDhakaBlog';
 import brandActivationBangladeshBlog from './brandActivationBangladeshBlog';
 import christmasBrandActivationBlog from './christmasBrandActivationBlog';
 import newYearCorporateEventBlog from './newYearCorporateEventBlog';
+import popeyeHomecomingBlog from './popeyeHomecomingBlog';
 
 export const blogs = [
+  popeyeHomecomingBlog,
   newYearCorporateEventBlog,
   christmasBrandActivationBlog,
   brandActivationBangladeshBlog,
