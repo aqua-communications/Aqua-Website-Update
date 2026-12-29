@@ -4,8 +4,10 @@ import brandActivationBangladeshBlog from './brandActivationBangladeshBlog';
 import christmasBrandActivationBlog from './christmasBrandActivationBlog';
 import newYearCorporateEventBlog from './newYearCorporateEventBlog';
 import popeyeHomecomingBlog from './popeyeHomecomingBlog';
+import brandActivationVsTraditionalAdvertisingBlog from './brandActivationVsTraditionalAdvertisingBlog';
 
 export const blogs = [
+  brandActivationVsTraditionalAdvertisingBlog,
   popeyeHomecomingBlog,
   newYearCorporateEventBlog,
   christmasBrandActivationBlog,
