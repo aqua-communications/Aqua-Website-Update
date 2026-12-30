@@ -11,18 +11,6 @@ const navLinks = [
   ['Contact', '/contact'],
 ];
 
-function SantaHat({ compact = false }) {
-  return (
-    <img
-      className={`menu-santa-hat${compact ? ' menu-santa-hat--compact' : ''}`}
-      src="/images/santa-hat.png"
-      alt=""
-      aria-hidden="true"
-      draggable="false"
-    />
-  );
-}
-
 export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
   const location = useLocation();
   const isHome = location.pathname === '/';
@@ -95,7 +83,6 @@ export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
             <span className="block h-[2.5px] w-full origin-right bg-white transition-transform duration-300 ease-out group-hover:scale-x-[0.82]" />
             <span className="block h-[2.5px] w-full origin-right bg-white transition-transform duration-300 ease-out group-hover:scale-x-[1.08]" />
           </span>
-          <SantaHat />
         </button>
       </div>
 
@@ -149,7 +136,6 @@ export default function Header({ onMenuOpen, menuOpen = false, onHomeClick }) {
               <span className="block h-[2px] w-full origin-right bg-white transition-transform duration-300 group-hover:scale-x-[0.76]" />
               <span className="block h-[2px] w-full origin-right bg-white transition-transform duration-300 group-hover:scale-x-[1.08]" />
             </span>
-            <SantaHat compact />
           </button>
         </div>
       </div>

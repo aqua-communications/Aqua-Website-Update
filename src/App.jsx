@@ -6,8 +6,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Header from './components/Header';
 import SlideOutMenu from './components/SlideOutMenu';
 import Footer from './components/Footer';
-import ChristmasSound from './components/ChristmasSound';
-import HolidayEffects from './components/HolidayEffects';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -87,7 +85,6 @@ export default function App() {
 
   return (
     <>
-      <HolidayEffects />
       <SlideOutMenu isOpen={menuOpen} onClose={() => setMenuOpen(false)} />
       <Header
         onMenuOpen={handleMenuOpen}
@@ -116,7 +113,6 @@ export default function App() {
         </Suspense>
         <Footer />
       </div>
-      <ChristmasSound />
     </>
   );
 }
